@@ -39,4 +39,3 @@ echo '</cert>' >> clients/$client.ovpn
 echo '<key>' >> clients/$client.ovpn
 cat clients/$client.pem >> clients/$client.ovpn
 echo '</key>' >> clients/$client.ovpn
-

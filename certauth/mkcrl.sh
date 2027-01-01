@@ -7,4 +7,4 @@ if [ $(realpath .) != "$PATHROOT" ]; then
 fi
 
 openssl ca -config meta/openssl.cnf -updatedb
-openssl ca -config meta/openssl.cnf -gen -out crl.pem
+openssl ca -config meta/openssl.cnf -gencrl -out crl.pem
