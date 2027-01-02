@@ -7,7 +7,7 @@ if [ $(realpath .) != "$PATHROOT" ]; then
 fi
 
 echo -n 'password: '
-read -s PW
+read PW
 echo ''
 
 openssl req\
