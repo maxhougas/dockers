@@ -6,7 +6,7 @@ if [ $(realpath .) != "$PATHROOT" ]; then
  exit 1
 fi
 
-serial=$(cat serial)
+serial=$(cat meta/serial)
 
 openssl req \
  -subj "$(sed '1!d' subj)ovpn/" \

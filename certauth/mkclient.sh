@@ -16,7 +16,7 @@ else
  client=$1
 fi
 
-serial=$(cat serial)
+serial=$(cat meta/serial)
 
 openssl req \
  -subj "$(sed '2!d' subj)$client/" \
