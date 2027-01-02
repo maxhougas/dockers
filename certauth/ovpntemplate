@@ -1,6 +1,0 @@
-client
-dev tun
-proto udp
-remote URL 1195
-resolv-retry infinite
-nobind
