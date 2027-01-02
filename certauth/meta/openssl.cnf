@@ -1,0 +1,30 @@
+[ ca ]
+default_ca = CA_default
+
+[ CA_default ]
+dir   = .
+certificate = $dir/ca.crt
+private_key = $dir/ca.pem
+new_certs_dir = $dir/clients
+database  = $dir/meta/index.txt
+serial    = $dir/meta/serial
+unique_subject = yes
+
+default_days  = 365
+default_crl_days = 365
+default_md  = default
+preserve  = no
+
+policy    = policy_anything
+
+crlnumber = $dir/meta/crlnumber
+crl   = $dir/meta/crl.pem
+
+[ policy_anything ]
+countryName   = optional
+stateOrProvinceName = optional
+localityName    = optional
+organizationName  = match
+organizationalUnitName  = supplied
+commonName    = supplied
+emailAddress    = optional

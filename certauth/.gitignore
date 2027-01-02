@@ -3,4 +3,4 @@ ca.*
 *.pem
 *.key
 *.csr
-meta/*
+subj

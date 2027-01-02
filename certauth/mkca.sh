@@ -12,6 +12,6 @@ echo ''
 
 openssl req\
  -addext 'basicConstraints=critical,CA:TRUE'\
- -subj 'SUBJECT' \
+ -subj $(sed '1!d' subj)"ca/" \
  -x509 -days 99999 -newkey rsa:2048 -passout pass:$PW\
  -keyout ca.pem -out ca.crt
