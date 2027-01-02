@@ -20,7 +20,7 @@ serial=$(cat meta/serial)
 
 openssl req \
  -subj "$(sed '2!d' subj)$client/" \
- -addext 'basicConstraints=critical,CA=FALSE' \
+ -addext 'basicConstraints=critical,CA:FALSE' \
  -addext 'keyUsage=critical,digitalSignature,keyEncipherment,keyAgreement' \
  -addext 'extendedKeyUsage=critical,clientAuth' \
  -noenc \

@@ -10,7 +10,7 @@ serial=$(cat meta/serial)
 
 openssl req \
  -subj "$(sed '1!d' subj)ovpn/" \
- -addext 'basicConstraints=critical,CA=FALSE' \
+ -addext 'basicConstraints=critical,CA:FALSE' \
  -addext 'keyUsage=critical,digitalSignature,keyEncipherment,keyAgreement' \
  -addext 'extendedKeyUsage=critical,serverAuth' \
  -noenc \
