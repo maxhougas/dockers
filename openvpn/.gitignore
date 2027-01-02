@@ -1,3 +1,5 @@
 *.pem
 *.key
 *.crt
+create.ovpn.al.sh
+!defaults.create.ovpn.al.sh
