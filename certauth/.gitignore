@@ -3,5 +3,3 @@ ca.*
 *.pem
 *.key
 *.csr
-subj
-ovpntemplate
